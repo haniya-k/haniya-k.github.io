@@ -1,2 +1,2 @@
 # haniya-k.github.io
-My engineering portfolio showcasing my projects, technical skills, and professional experience in mechatronic engineering.
+Engineering portfolio showcasing my projects, technical skills, and professional experience in mechatronic engineering.
